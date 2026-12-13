@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.RetroDraw" parent="android:Theme.Material.NoActionBar" />
+</resources>
